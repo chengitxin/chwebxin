@@ -35,4 +35,4 @@
 
 - 登录页：`/login`，注册页：`/register`
 - 默认管理员账号（已随 `prisma/data.db` 内置）：
-- 用户名：admin  密码：Admin@123
+- 超级管理员用户名：admin  密码：请联系QQ281179908咨询
